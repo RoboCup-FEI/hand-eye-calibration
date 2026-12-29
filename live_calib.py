@@ -23,9 +23,9 @@ LINK_CHAIN = [
     ("arm_5_link", "arm_6_link"),
 ]
 
-# ChArUco board parameters (7x5, square 30mm, marker 20mm)
+# ChArUco board parameters (7x5, square 29.2mm, marker 19.47mm)
 board = cv2.aruco.CharucoBoard(
-    (7, 5), 0.030, 0.020, cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_6X6_250)
+    (7, 5), 0.0292, 0.01947, cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_6X6_250)
 )
 detector = cv2.aruco.CharucoDetector(board)
 # =================================================
