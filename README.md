@@ -2,7 +2,7 @@
 
 Scripts for calibrating an Intel RealSense camera mounted on a 6-DOF robotic arm.
 
-Uses a 7x5 ChArUco board with 30 mm squares and 20 mm markers, and solves the transformation via cv2.calibrateHandEye.
+Uses a 7x5 ChArUco board with 29.2 mm squares and 19.47 mm markers, and solves the transformation via cv2.calibrateHandEye.
 
 ## Dependencies
 
